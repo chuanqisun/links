@@ -70,4 +70,4 @@ Before finishing any update to `index.md`:
 - Every referenced `./assets/0N-<slug>/thumbnail.webp` exists, is `1280×720` WebP, and has been visually inspected.
 - Every external URL returns HTTP 200 and places source-of-truth links first.
 - Items are strictly newest-first and follow the exact 5-block Markdown structure.
-- `index.md` reads cleanly as raw Markdown / local preview with zero build tools, and renders cleanly on desktop (`>= 680px` side-by-side) and mobile (`< 680px` stacked) without horizontal overflow.
+- `index.md` reads cleanly as raw Markdown / local preview with zero build tools, and renders cleanly across desktop (`>= 680px` wide side-by-side), mobile (`360px–679px` compact side-by-side), and extra-narrow screens (`< 360px` stacked) without horizontal overflow.

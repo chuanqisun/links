@@ -42,18 +42,33 @@ Steer ideas like a space pilot in this browser prototype, exploring how writing 
 
 <style>
 .container-lg { max-width: 780px; }
-.markdown-body > p:first-of-type { font-size: 1.05em; margin-bottom: 24px; }
-.markdown-body h2 { clear: both; margin-top: 32px; margin-bottom: 14px; font-size: 1.35em; }
+.markdown-body > p:first-of-type { font-size: 0.95em; margin-bottom: 14px; }
+.markdown-body h1 { font-size: 1.5em; margin-bottom: 10px; }
+.markdown-body h2 { clear: both; margin-top: 18px; margin-bottom: 8px; padding-bottom: 0.2em; font-size: 1.15em; }
 .markdown-body h2 a { color: #24292e; }
 .markdown-body h2 a:hover { color: #0366d6; text-decoration: none; }
-.markdown-body h2 + p { margin-bottom: 10px; }
+.markdown-body h2 + p { margin-bottom: 8px; }
 .markdown-body h2 + p img { display: block; width: 100%; box-sizing: border-box; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; border: 1px solid #e1e4e8; transition: border-color 0.15s ease; }
 .markdown-body h2 + p a:hover img { border-color: #0366d6; }
-.markdown-body h2 + p + p { margin-bottom: 8px; }
-.markdown-body h2 + p + p code { color: #586069; background: #f6f8fa; font-size: 0.8em; }
-.markdown-body h2 + p + p + p { margin-bottom: 10px; }
+.markdown-body h2 + p + p { margin-bottom: 4px; line-height: 1.2; }
+.markdown-body h2 + p + p code { color: #586069; background: #f6f8fa; font-size: 0.78em; }
+.markdown-body h2 + p + p + p { font-size: 0.875em; line-height: 1.4; margin-bottom: 6px; }
+.markdown-body h2 + p + p + p + p { font-size: 0.875em; margin-bottom: 8px; }
 .markdown-body .footer { clear: both; }
+@media (max-width: 679px) {
+  .container-lg.my-5 { margin-top: 16px !important; margin-bottom: 24px !important; }
+}
+@media (min-width: 360px) and (max-width: 679px) {
+  .markdown-body h2 + p { float: left; width: 38%; margin: 2px 12px 12px 0; }
+  .markdown-body h2 + p + p, .markdown-body h2 + p + p + p, .markdown-body h2 + p + p + p + p { margin-left: calc(38% + 12px); }
+}
 @media (min-width: 680px) {
+  .markdown-body h1 { font-size: 2em; margin-bottom: 16px; }
+  .markdown-body > p:first-of-type { font-size: 1.05em; margin-bottom: 24px; }
+  .markdown-body h2 { margin-top: 32px; margin-bottom: 14px; padding-bottom: 0.3em; font-size: 1.35em; }
   .markdown-body h2 + p { float: left; width: 280px; margin: 0 22px 24px 0; }
+  .markdown-body h2 + p + p { margin-left: 302px; margin-bottom: 8px; line-height: inherit; }
+  .markdown-body h2 + p + p + p { margin-left: 302px; font-size: 1em; line-height: 1.5; margin-bottom: 10px; }
+  .markdown-body h2 + p + p + p + p { margin-left: 302px; font-size: 1em; margin-bottom: 16px; }
 }
 </style>
