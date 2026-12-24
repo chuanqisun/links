@@ -1,5 +1,6 @@
 title: "Links"
 exclude:
   - AGENTS.md
+  - README.md
   - raw.md
   - node_modules
