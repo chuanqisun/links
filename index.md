@@ -2,41 +2,41 @@
 
 ## [Continuous UI](https://github.com/chuanqisun/continuous-ui)
 
-[![Continuous UI — spatial canvas unfolding a concept card inside a radial focus lens](./assets/04-continuous-ui/thumbnail.webp)](https://github.com/chuanqisun/continuous-ui)
+[![Continuous UI: spatial canvas unfolding a concept card inside a radial focus lens](./assets/04-continuous-ui/thumbnail.webp)](https://github.com/chuanqisun/continuous-ui)
 
 `2026-12-24`
 
-Navigate generative content by continuous zooming—move from overview to detail on one canvas without losing context.
+Explore generative content on one spatial canvas, zooming smoothly from overview to detail without losing your place.
 
 [**GitHub**](https://github.com/chuanqisun/continuous-ui) · [Live Demo](https://chuanqisun.github.io/continuous-ui/)
 
 ## [Upstream](https://github.com/chuanqisun/upstream)
 
-[![Upstream — local-first dark-mode GitHub Projects client with issue table and detail pane](./assets/03-upstream/thumbnail.webp)](https://github.com/chuanqisun/upstream)
+[![Upstream: local-first dark-mode GitHub Projects client with issue table and detail pane](./assets/03-upstream/thumbnail.webp)](https://github.com/chuanqisun/upstream)
 
 `2026-12-14`
 
-Local-first web client for GitHub Projects—mirrors issues into browser SQLite so search, triage, and offline edits feel instant.
+Mirror GitHub Projects into browser SQLite in a local-first web client, keeping search, triage, and offline edits instant.
 
 [**GitHub**](https://github.com/chuanqisun/upstream) · [Live Demo](https://chuanqisun.github.io/upstream/?demo=true&item=66)
 
 ## [Remember Jacky Liang](https://www.linkedin.com/pulse/last-day-work-sun-chu%C3%A1nq%C3%AD-0qlme)
 
-[![Remember Jacky Liang — 23-panel visual memorial of Chinese American immigrant workers from 1853 to 2026](./assets/02-jacky-liang/thumbnail.webp)](https://www.linkedin.com/pulse/last-day-work-sun-chu%C3%A1nq%C3%AD-0qlme)
+[![Remember Jacky Liang: 23-panel visual memorial of Chinese American immigrant workers from 1853 to 2026](./assets/02-jacky-liang/thumbnail.webp)](https://www.linkedin.com/pulse/last-day-work-sun-chu%C3%A1nq%C3%AD-0qlme)
 
 `2026-12-09`
 
-Visual essay ("Last Day of Work") remembering Jacky Liang and 23 documented cases (1853–2026) of Chinese American immigrant workers lost to violence.
+*Last Day of Work* remembers Jacky Liang and 23 documented cases of Chinese American immigrant workers lost to violence since 1853.
 
 [**LinkedIn Article**](https://www.linkedin.com/pulse/last-day-work-sun-chu%C3%A1nq%C3%AD-0qlme)
 
 ## [Spaceship](https://github.com/chuanqisun/spaceship)
 
-[![Spaceship — realtime LLM writing interface with attention bars and radial steering dial](./assets/01-spaceship/thumbnail.webp)](https://github.com/chuanqisun/spaceship)
+[![Spaceship: realtime LLM writing interface with attention bars and radial steering dial](./assets/01-spaceship/thumbnail.webp)](https://github.com/chuanqisun/spaceship)
 
 `2026-11-15`
 
-Steer ideas like a space pilot—a browser prototype exploring realtime writing interfaces for 60 FPS LLMs.
+Steer ideas like a space pilot in this browser prototype, exploring how writing changes when LLMs reach 60 FPS.
 
 [**GitHub**](https://github.com/chuanqisun/spaceship) · [Live Demo](https://chuanqisun.github.io/spaceship/)
 

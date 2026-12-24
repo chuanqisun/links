@@ -19,10 +19,15 @@ Instructions and design principles for maintaining this minimalist social link i
 - Each item may have multiple sub-links, ordered by authority: **source of truth first** (e.g., GitHub repo > live demo; canonical essay URL for writing).
 - Point the item heading (`##`), the clickable thumbnail, and the **bold** first sub-link to the source-of-truth URL.
 
-### Honest, Simple Taglines
+### Honest, Simple Taglines (Joseph M. Williams, *Style*)
 - Give every item a single clear tagline (~90–140 characters, 1–2 lines on desktop).
 - Start from the GitHub repo description/README or article lead when available.
-- Balance the hook with honesty: communicate both **"what"** it is and **"why"** it matters in the simplest possible words—no marketing fluff.
+- Balance the hook with honesty: communicate both **"what"** it is and **"why"** it matters in the simplest possible words, with no marketing fluff.
+- Embody the lessons of Joseph M. Williams' *Style: Lessons in Clarity and Grace*:
+  - **Characters and actions:** Lead with concrete subjects and active verbs; avoid abstract nominalizations and choppy fragments.
+  - **Stress position:** End each sentence on its strongest, most meaningful payoff (the "why").
+  - **Grace:** Use balanced parallel structure, clean modifiers (such as participial free modifiers), and climactic end-weight (shorter elements before longer ones) so every tagline reads smoothly aloud.
+  - **Avoid em dashes (`—`):** Never use em dashes to splice two halves of a tagline together; weave "what" and "why" into one syntactically unified sentence.
 
 ### Media Assets (`./assets/`)
 - Organize assets in chronologically numbered folders so older folders never need renumbering:
