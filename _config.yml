@@ -1,0 +1,4 @@
+exclude:
+  - AGENTS.md
+  - raw.md
+  - node_modules

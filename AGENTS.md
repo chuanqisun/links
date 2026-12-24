@@ -46,6 +46,7 @@ Instructions and design principles for maintaining this minimalist social link i
   - Do **not** use Jekyll Liquid tags (`{{ ... }}`, `{% ... %}`), Kramdown-only attributes (`{: ... }`), YAML front matter bloat, or build-dependent links.
   - Always use relative `./assets/...` image paths so thumbnails render locally without a server.
 - **Optimize for the GitHub Pages default Jekyll theme (`jekyll-theme-primer`):**
+  - Keep `_config.yml` excluding `AGENTS.md` and `raw.md` so the Jekyll builder does not publish internal source or instruction files to GitHub Pages.
   - Omit a top `# H1` in `index.md` unless `_config.yml` sets a matching `title:`, because Primer automatically renders the repository name (`links`) as `<h1>` above the content.
   - Keep every feed item to this exact **5-block Markdown template** so AnchorJS generates clean slugs (`#continuous-ui`) and the bottom `<style>` selectors align automatically:
 
