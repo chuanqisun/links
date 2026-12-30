@@ -4,6 +4,12 @@
 - GitHub: https://github.com/chuanqisun/
 - Personal Website: https://chuanqisu.com
 
+## Warp TTS
+
+- 2026-12-30
+- demo: https://chuanqisun.github.io/warp-tts/
+- repo: https://github.com/chuanqisun/warp-tts
+
 ## Continuous UI
 
 - 2026-12-24

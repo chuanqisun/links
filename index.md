@@ -1,5 +1,15 @@
 **Sun Chuánqí** · [LinkedIn](https://www.linkedin.com/in/chuanqi-sun/) · [GitHub](https://github.com/chuanqisun/) · [Website](https://chuanqisun.com)
 
+## [Warp TTS](https://github.com/chuanqisun/warp-tts)
+
+[![Warp TTS: vintage beige hardware speech console with CRT passage display and pink speed dial](./assets/05-warp-tts/thumbnail.webp)](https://github.com/chuanqisun/warp-tts)
+
+`2026-12-30`
+
+Synthesize neural speech locally in the browser with 262 KB of WebAssembly, streaming 24 kHz voice at 300× real time.
+
+[**GitHub**](https://github.com/chuanqisun/warp-tts) · [Live Demo](https://chuanqisun.github.io/warp-tts/)
+
 ## [Continuous UI](https://github.com/chuanqisun/continuous-ui)
 
 [![Continuous UI: spatial canvas unfolding a concept card inside a radial focus lens](./assets/04-continuous-ui/thumbnail.webp)](https://github.com/chuanqisun/continuous-ui)
